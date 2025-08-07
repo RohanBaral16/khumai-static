@@ -1,0 +1,124 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    margin: 0;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+    width: 100px;
+}
+/* Hometown Homepage */
+#hero{
+    background-image: url("images/fishtail.png");
+    background-size: cover;
+    height: 343px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+#activities{
+    background-color: #F1FAEE;
+    height: 378px;
+}
+#guide{
+    height: 398px;
+    background-color: #ffffff;
+}
+#title{
+    background-color: darkblue;
+    color: #ffffff;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 32 px;
+    margin-bottom: 11px;
+}
+#title-description{
+    background-color: #457B9D;
+    color: #ffffff;
+    padding: 5px 10px;
+    border-radius: 10px;
+    width: 412px;
+    font-size: 19px;
+    margin-top: 0px;
+}
+#activities-section{
+    display: flex;
+    justify-content: space-around;
+    
+}
+.act-img{
+    border-radius: 50%;
+}
+#activities{
+    display: flex;
+    flex-direction: column;
+}
+.activity-list{
+    width: 198px;
+    margin-top: 0px;
+}
+.activity-heading{
+    font-size: 18px;
+    color: #1D3557;
+    font-weight: bold;
+}
+.activity-description{
+    font-size: 16px;
+    color: #1D3557;
+}
+#activity{
+    margin-top: 40px;
+    margin-bottom: 50px;
+}
+#guide{
+    border-radius: 10px;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    height: 294px;
+    width: 400px;
+    background-color: #A8DADC;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    justify-content: center;
+    align-items: center;
+    border-bottom:10px solid #1D3557 ;
+}
+#guide img{
+    width: 180px;
+    height: 248px;
+    border-radius: 10px;
+    margin: 13px;
+    margin-right: 7px;
+}
+#guide-description{
+    width: 189px;
+    margin-right: 15px;
+}
+#guide-description h3{
+    font-size: 24px;
+    font-weight: bold;
+    color: #1D3557;
+}
+#guide-description p{
+    font-size: 16px;
+    font-style: italic;
+    color: #1D3557;
+}
+#guide-description h4{
+    font-size: 16px;
+    font-weight: bold;
+    color: #1D3557;
+}
